@@ -22,7 +22,6 @@ help_menu = {
              "help" : "Displays a list of valid commands.",
              "singlescan" : "Enables the user to choose a file and tool to perform a scan.",
              "securityscan" : "Runs ClamAV, Trivy, and Tracee and creates a report and plan.",
-             "envscan" : "Runs a multi-file scan on all files in /containers.",
              "exit" : "Quit the program and return to the shell.",
              "q" : "An alias for \"exit\""
             }
@@ -201,12 +200,6 @@ while True:
                 compose_service = input("DockerEnvScanner/securityscan> ").strip() or None
             SecurityScan(image, source_path, compose_service).run(False)
 
-            continue
-
-        case "envscan":
-            global_cmd = "envscan"
-            #TODO run a novel scan of all files in /containers and report their relationships
-            print("envscan not implemented.")
             continue
 
         case "exit":

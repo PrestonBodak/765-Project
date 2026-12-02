@@ -14,6 +14,8 @@ https://docs.clamav.net/manual/Installing/Packages.html/
 For Ubuntu or Debian, run:
 `sudo apt install clamav`
 
+If you encounter errors referring to an outdated database, run: `sudo freshclam`
+
 ### Trivy:
 http://trivy.dev/docs/latest/getting-started/installation/
 
@@ -27,3 +29,7 @@ Must be installed such that a valid symlink for `tracee` exists in /usr/local/bi
 The most recent Tracee binary can be found here: https://github.com/aquasecurity/tracee/releases
 
 Once you have downloaded the binary for Tracee, link it to a global command with: `sudo ln -s [FULL PATH TO BINARY] /usr/local/bin/tracee`
+
+# Reproducing Results
+
+Our paper uses Plex and Immich as examples of popular self-hosting services with identified vulnerabilities. Using *securityscan* to reproduce our experiment, you can pass their images as plexinc/pms-docker and ghcr.io/immich-app/immich-server:v3 respectively.
